@@ -35,7 +35,17 @@
 | [Post-Installation Configuration](https://github.com/anthonymaleke/osticket-post-install) | ▶ Video included |
 | [Ticket Lifecycle & SLAs](https://github.com/anthonymaleke/osticket-lifecycle) | ▶ Video included |
 
-## 02 · Certifications
+## 02 · Security Operations Projects
+ 
+### SIEM (Wazuh on Azure)
+ 
+| Project | Notes |
+|---|---|
+| [Azure Prerequisites & Network Setup](https://github.com/anthonymaleke/wazuh-azure-prereqs) | ▶ Video included |
+| [Wazuh Installation & Dashboard](https://github.com/anthonymaleke/wazuh-install) | ▶ Video included |
+| [Windows Agent & Threat Detection](https://github.com/anthonymaleke/wazuh-agent-detection) | ▶ Video included |
+
+## 03 · Certifications
 
 **Earned**
 
