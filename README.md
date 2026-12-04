@@ -45,6 +45,12 @@
 | [Wazuh Installation & Dashboard](https://github.com/anthonymaleke/wazuh-install) | ▶ Video included |
 | [Windows Agent & Threat Detection](https://github.com/anthonymaleke/wazuh-agent-detection) | ▶ Video included |
 
+### SOAR (Wazuh, Shuffle & TheHive on Azure)
+ 
+| Project | Notes |
+|---|---|
+| [Automated Mimikatz Detection & Response](https://github.com/anthonymaleke/SOAR-lab) | ▶ Video pending... |
+
 ## 03 · Certifications
 
 **Earned**
