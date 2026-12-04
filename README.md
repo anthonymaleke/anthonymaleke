@@ -49,7 +49,7 @@
  
 | Project | Notes |
 |---|---|
-| [Automated Mimikatz Detection & Response](https://github.com/anthonymaleke/SOAR-lab) | ▶ Video pending... |
+| [End-to-End SOAR Pipeline](https://github.com/anthonymaleke/SOAR-lab) | ▶ Video pending... |
 
 ## 03 · Certifications
 
